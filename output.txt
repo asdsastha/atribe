@@ -1,0 +1,40 @@
+
+=== 1. Creating items and members ===
+Created: Book: Python 101 by A. Rao (ID 1)
+Created: Magazine: Tech Monthly, issue 42 (ID 2)
+Created: DVD: Inception, 148 min (ID 3)
+Members: Alice (limit 3), Bob (limit 1)
+
+=== 2. Borrowing (and the 'already borrowed' error) ===
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: 'Python 101' is already borrowed.
+
+=== 3. Borrow limit reached ===
+Could not borrow: Bob has reached the limit of 1 items.
+
+=== 4. Returning something not borrowed ===
+Could not return: Alice has not borrowed 'Tech Monthly'.
+
+=== 5. Borrowing something that is not a library item ===
+Could not borrow: Only LibraryItem instances can be borrowed.
+
+=== 6. Current borrowed lists ===
+['Python 101']
+['Tech Monthly']
+
+=== 7. Returning late (fee calculated) ===
+Alice paid Rs 6
+Book available again? True
+
+=== 8. Polymorphism: one loop, no type checks ===
+Book: Python 101 by A. Rao (ID 1)   -> late fee for 3 days: ₹ 6
+Magazine: Tech Monthly, issue 42 (ID 2) -> late fee for 3 days: ₹ 3
+DVD: Inception, 148 min (ID 3)      -> late fee for 3 days: ₹ 15
+
+=== 9. Encapsulation ===
+AttributeError: 'Book' object has no attribute '__available'
+Proper way -> book.is_available(): True
+
+=== 10. Class attribute shared by all objects ===
+Total items created: 3
+Same value via Book: 3 | via an instance: 3
